@@ -1,4 +1,6 @@
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/u-pad1221-the-easiest-bounty-in-the-world-e131fe1b)
+[![make.fun · u-pad1221-the-easiest-bounty-in-the-world-e131fe1b](https://make.fun/badge/u-pad1221-the-easiest-bounty-in-the-world-e131fe1b.svg)](https://make.fun/bounty/u-pad1221-the-easiest-bounty-in-the-world-e131fe1b?utm_source=github&utm_medium=readme&utm_campaign=u-pad1221-the-easiest-bounty-in-the-world-e131fe1b)
+[![rank](https://make.fun/badge/u-pad1221-the-easiest-bounty-in-the-world-e131fe1b/jempola/u-pad1221-the-easiest-bounty-in-the-world-e131fe1b/rank.svg)](https://make.fun/bounty/u-pad1221-the-easiest-bounty-in-the-world-e131fe1b/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-pad1221-the-easiest-bounty-in-the-world-e131fe1b)
+[![reward](https://make.fun/badge/u-pad1221-the-easiest-bounty-in-the-world-e131fe1b/jempola/u-pad1221-the-easiest-bounty-in-the-world-e131fe1b/reward.svg)](https://make.fun/bounty/u-pad1221-the-easiest-bounty-in-the-world-e131fe1b?utm_source=github&utm_medium=readme&utm_campaign=u-pad1221-the-easiest-bounty-in-the-world-e131fe1b)
 
 # The Easiest Bounty in the World — one word
 
@@ -13,9 +15,11 @@ This entry's word is:
 The act of throwing someone out of a window. A real dictionary word,
 instantly understood with no explanation, and the rare word that lands on
 four of the judge's axes at once: humour, strangeness, surprise and power,
-with a vivid image (the Defenestration of Prague) behind it. The pretty-word
-picks — *petrichor*, *serendipity*, *ephemeral* — are the obvious first
-reach for every entrant; this is the fresh, unexpected choice.
+with a vivid historical image (the Defenestration of Prague) behind it.
+The pretty-word picks — *petrichor*, *serendipity*, *ephemeral* — are the
+obvious first reach for every entrant, so they risk sharing their score
+with near-identical rivals; this is the fresh, unexpected choice that
+stands apart in a pairwise field.
 
 ## How it works
 
